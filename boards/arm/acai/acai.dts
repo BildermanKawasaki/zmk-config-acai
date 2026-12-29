@@ -18,7 +18,7 @@
         zephyr,console = &cdc_acm_uart;
         zephyr,code-partition = &code_partition;
         zmk,kscan = &kscan;
-        zmk,matrix_transform = &transform_uni_3x2u;
+        zmk,matrix_transform = &default_transform;
     };
 
     xtal_clk: xtal-clk {
@@ -28,7 +28,7 @@
 	};
 
     // 2 x 3u or  2.25u-2.75u
-    transform_uni_3x2u: transform_uni_3x2u {
+    default_transform: default_transform {
         compatible = "zmk,matrix-transform";
         rows = <5>;
 		columns = <12>;        
