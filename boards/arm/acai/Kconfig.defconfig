@@ -1,0 +1,13 @@
+if BOARD_ACAI
+
+config BOARD
+    default "acai"
+    depends on SOC_RP2040
+
+config ZMK_KEYBOARD_NAME
+    default "acai"
+
+config RP2_FLASH_W25Q080
+	default y
+    
+endif
